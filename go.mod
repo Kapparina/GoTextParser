@@ -1,4 +1,4 @@
-module github.com/Kapparina/GoTextParser
+module github.com/kapparina/gotextparser
 
 go 1.25.3
 
